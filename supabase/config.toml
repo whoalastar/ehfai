@@ -1,0 +1,7 @@
+project_id = "aydupmczhqofujpgwags"
+
+[functions.chat]
+verify_jwt = false
+
+[functions.image-ai]
+verify_jwt = false
